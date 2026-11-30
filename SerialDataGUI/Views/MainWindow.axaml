@@ -65,13 +65,9 @@
                       RowSpacing="10">
 
                     <ToggleButton Grid.Row="0" Grid.Column="0"
-                                  IsChecked="{Binding D08, Mode=TwoWay}">D08</ToggleButton>
+                                  IsChecked="{Binding D08, Mode=TwoWay}">D08 (LED 1)</ToggleButton>
                     <ToggleButton Grid.Row="0" Grid.Column="1"
-                                  IsChecked="{Binding D09, Mode=TwoWay}">D09</ToggleButton>
-                    <ToggleButton Grid.Row="0" Grid.Column="2"
-                                  IsChecked="{Binding D10, Mode=TwoWay}">D10</ToggleButton>
-                    <ToggleButton Grid.Row="0" Grid.Column="3"
-                                  IsChecked="{Binding D11, Mode=TwoWay}">D11</ToggleButton>
+                                  IsChecked="{Binding D09, Mode=TwoWay}">D09 (LED 2)</ToggleButton>
 
                     <Button Grid.Row="0" Grid.Column="4" Grid.ColumnSpan="2"
                             Command="{Binding SendCommand}">Send</Button>
@@ -99,12 +95,12 @@
                     <TextBlock Grid.Row="0" Grid.Column="4" Grid.ColumnSpan="2"
                                Text="{Binding InvalidPacketCount, StringFormat='Invalid: {0}'}" />
 
-                    <TextBlock Grid.Row="1" Grid.Column="0">A0</TextBlock>
-                    <TextBlock Grid.Row="1" Grid.Column="1">A1</TextBlock>
-                    <TextBlock Grid.Row="1" Grid.Column="2">A2</TextBlock>
-                    <TextBlock Grid.Row="1" Grid.Column="3">A3</TextBlock>
-                    <TextBlock Grid.Row="1" Grid.Column="4">A4</TextBlock>
-                    <TextBlock Grid.Row="1" Grid.Column="5">A5</TextBlock>
+                    <TextBlock Grid.Row="1" Grid.Column="0">A0: Shunt</TextBlock>
+                    <TextBlock Grid.Row="1" Grid.Column="1">A1: Batt</TextBlock>
+                    <TextBlock Grid.Row="1" Grid.Column="2">A2: Solar</TextBlock>
+                    <TextBlock Grid.Row="1" Grid.Column="3">A3: LED 1</TextBlock>
+                    <TextBlock Grid.Row="1" Grid.Column="4">A4: LED 2</TextBlock>
+                    <TextBlock Grid.Row="1" Grid.Column="5">A5: Current</TextBlock>
 
                     <TextBlock Grid.Row="2" Grid.Column="0" Text="{Binding A0}" />
                     <TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding A1}" />

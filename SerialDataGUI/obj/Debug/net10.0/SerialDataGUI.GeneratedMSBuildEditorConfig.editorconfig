@@ -9,7 +9,7 @@ build_property.AvaloniaNameGeneratorAttachDevTools = true
 build_property.AvaloniaUseCompiledBindingsByDefault = true
 build_property.AvaloniaMainPackageVersion = 12.1.4
 build_property.AvaloniaPreviewerNetCoreToolPath = /home/lodestone/.nuget/packages/avalonia/12.1.4/buildTransitive//../tools/net8.0/designer/Avalonia.Designer.HostApp.dll
-build_property.AvaloniaResourcePaths = /home/lodestone/cmsn/repos/Lab08/SerialDataGUI/Assets/avalonia-logo.ico,/home/lodestone/cmsn/repos/Lab08/SerialDataGUI/App.axaml,/home/lodestone/cmsn/repos/Lab08/SerialDataGUI/Views/MainWindow.axaml
+build_property.AvaloniaResourcePaths = /home/lodestone/cmsn/repos/Lab09/SerialDataGUI/Assets/avalonia-logo.ico,/home/lodestone/cmsn/repos/Lab09/SerialDataGUI/App.axaml,/home/lodestone/cmsn/repos/Lab09/SerialDataGUI/Views/MainWindow.axaml
 build_property.MvvmToolkitEnableINotifyPropertyChangingSupport = true
 build_property._MvvmToolkitIsUsingWindowsRuntimePack = false
 build_property.CsWinRTComponent = 
@@ -26,14 +26,14 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = SerialDataGUI
-build_property.ProjectDir = /home/lodestone/cmsn/repos/Lab08/SerialDataGUI/
+build_property.ProjectDir = /home/lodestone/cmsn/repos/Lab09/SerialDataGUI/
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[/home/lodestone/cmsn/repos/Lab08/SerialDataGUI/App.axaml]
+[/home/lodestone/cmsn/repos/Lab09/SerialDataGUI/App.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[/home/lodestone/cmsn/repos/Lab08/SerialDataGUI/Views/MainWindow.axaml]
+[/home/lodestone/cmsn/repos/Lab09/SerialDataGUI/Views/MainWindow.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml

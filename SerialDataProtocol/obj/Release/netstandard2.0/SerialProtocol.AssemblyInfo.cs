@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SerialProtocol")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+98123721eccbaf5837806e0c60b5c0d13d3f7858")]
 [assembly: System.Reflection.AssemblyProductAttribute("SerialProtocol")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SerialProtocol")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

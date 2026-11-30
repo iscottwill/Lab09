@@ -37,7 +37,7 @@
 /usr/share/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.13/ref/net10.0/Microsoft.Win32.Registry.dll
 /usr/share/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.13/ref/net10.0/mscorlib.dll
 /usr/share/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.13/ref/net10.0/netstandard.dll
-/home/lodestone/cmsn/repos/Lab08/SerialDataProtocol/bin/Debug/netstandard2.0/SerialProtocol.dll
+/home/lodestone/cmsn/repos/Lab09/SerialDataProtocol/bin/Debug/netstandard2.0/SerialProtocol.dll
 /home/lodestone/.nuget/packages/skiasharp/3.119.4/ref/net10.0/SkiaSharp.dll
 /usr/share/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.13/ref/net10.0/System.AppContext.dll
 /usr/share/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.13/ref/net10.0/System.Buffers.dll

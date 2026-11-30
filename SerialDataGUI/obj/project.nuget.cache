@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "qDoc8sewL/k=",
+  "dgSpecHash": "oYS1vnrbxq8=",
   "success": true,
-  "projectFilePath": "/home/lodestone/cmsn/repos/Lab08/SerialDataGUI/SerialDataGUI.csproj",
+  "projectFilePath": "/home/lodestone/cmsn/repos/Lab09/SerialDataGUI/SerialDataGUI.csproj",
   "expectedPackageFiles": [
     "/home/lodestone/.nuget/packages/avalonia/12.1.4/avalonia.12.1.4.nupkg.sha512",
     "/home/lodestone/.nuget/packages/avalonia.angle.windows.natives/2.1.27548.20260419/avalonia.angle.windows.natives.2.1.27548.20260419.nupkg.sha512",

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SerialDataGUI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+98123721eccbaf5837806e0c60b5c0d13d3f7858")]
 [assembly: System.Reflection.AssemblyProductAttribute("SerialDataGUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SerialDataGUI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

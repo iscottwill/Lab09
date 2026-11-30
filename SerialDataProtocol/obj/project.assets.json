@@ -185,11 +185,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/lodestone/cmsn/repos/Lab08/SerialDataProtocol/SerialProtocol.csproj",
+      "projectUniqueName": "/home/lodestone/cmsn/repos/Lab09/SerialDataProtocol/SerialProtocol.csproj",
       "projectName": "SerialProtocol",
-      "projectPath": "/home/lodestone/cmsn/repos/Lab08/SerialDataProtocol/SerialProtocol.csproj",
+      "projectPath": "/home/lodestone/cmsn/repos/Lab09/SerialDataProtocol/SerialProtocol.csproj",
       "packagesPath": "/home/lodestone/.nuget/packages/",
-      "outputPath": "/home/lodestone/cmsn/repos/Lab08/SerialDataProtocol/obj/",
+      "outputPath": "/home/lodestone/cmsn/repos/Lab09/SerialDataProtocol/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/lodestone/.nuget/NuGet/NuGet.Config"
